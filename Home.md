@@ -4,18 +4,10 @@ Welcome to the include-cpp.github.io wiki!
 
 The live site is: https://www.includecpp.org
 
-## Editing and testing the site
+Pages here:
 
-TODO Document:
-
-* Forking the repo
-* Setting up Jekyll
-* Running `bundle exec jekyll serve`
-
-## Testing
-
-2019-12-10 The following URLs existed before migration to the Minimal Mistakes theme, and should still work afterwards:
-
+* [Developing the Site](Developing-the-Site)
+* [Editing Content](Editing-Content)
 * [Testing the Site](Testing-the-Site)
 
 
