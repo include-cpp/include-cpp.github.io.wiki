@@ -10,4 +10,7 @@
 * It's worth watching the video on its home page
 * Recommendations:
     * Use the (default) WCAG2AA standards format
+    * Note that it shows the error and warning counts at the bottom of its screen, after the analysis is complete
+    * When adding new images, do go through its process of checking images and captions (explained in the video)
     * Treat any errors as critical and try hard to fix them
+
