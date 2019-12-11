@@ -21,6 +21,10 @@ Note that as you then edit the site and save changes, the site gets rebuilt, and
 
 Changing the site configuration may require re-running `bundle exec jekyll serve`.
 
+## Documentation
+
+The [Minimal Mistakes Documentation](https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/) is good.
+
 ## Important files
 
 **Note**: where sub-directories are mentioned in the links below, it's worth looking at all the other files in the same sub-directories.
