@@ -1,7 +1,7 @@
 Things to test, depending on the nature of changes made:
 
 * The Discord invitation link
-  * that clicking on it takes you to an invitation to join Discord (you may need to not be logged in 
+  * that clicking on it takes you to an invitation to join Discord (you may need to not be logged in) 
 * The Contact Form on the front page
   * that if you send a request, Sy Brand gets the email
 * That the following URLs all work:
