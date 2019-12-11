@@ -1,5 +1,3 @@
-# Accessibility
-
 ## Things to do
 
 * Keep images under 100kb
