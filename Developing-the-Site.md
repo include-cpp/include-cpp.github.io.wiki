@@ -25,9 +25,20 @@ Changing the site configuration may require re-running `bundle exec jekyll serve
 
 ## Important files
 
+**Note**: where sub-directories are mentioned in the links below, it's worth looking at all the other files in the same sub-directories.
+
 * [_config.yml](https://github.com/include-cpp/include-cpp.github.io/blob/master/_config.yml)
+  * Settings that affect the entire site, things like the site URL, twitter account name
+  * Changes to this file are not automatically reloaded in the test server
 * [ _data/navigation.yml](https://github.com/include-cpp/include-cpp.github.io/blob/master/_data/navigation.yml)
+  * The links that show in the menus at the top and sidebar
 * [_includes/footer.html](https://github.com/include-cpp/include-cpp.github.io/blob/master/_includes/footer.html)
+  * Changes the footer at the bottom of the screen
+  * Perhaps the changes here should have gone in [_includes/footer/custom.html](https://github.com/include-cpp/include-cpp.github.io/blob/master/_includes/footer/custom.html)
 * [_includes/head/custom.html](https://github.com/include-cpp/include-cpp.github.io/blob/master/_includes/head/custom.html)
+  * This is where our custom fonts are loaded
 * [_layouts/home.html](https://github.com/include-cpp/include-cpp.github.io/blob/master/_layouts/home.html)
+  * The layout of the front page
 * [_sass/minimal-mistakes/_variables.scss](https://github.com/include-cpp/include-cpp.github.io/blob/master/_sass/minimal-mistakes/_variables.scss)
+  * Most style settings are controlled from here, things like colours, font sizes, etc
+
