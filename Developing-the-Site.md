@@ -1,5 +1,3 @@
-# Developing the Site
-
 Notes for those who wish to change the behaviour or appearing of the site, and to run it on their own machine, to test changes.
 
 These are mostly intended for those not familiar with developing static websites with [Jekyll](https://jekyllrb.com).
