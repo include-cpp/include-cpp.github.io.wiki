@@ -9,6 +9,6 @@ Things to consider
     * [ ] Home page?
     * [ ] Side bar?
     * [ ] Any other pages?
-* [ ] Check it for accessibility
+* [ ] Check it for [accessibility](https://github.com/include-cpp/include-cpp.github.io/wiki/Accessibility)
 * [ ] Tell our discord about it while still a draft
 
