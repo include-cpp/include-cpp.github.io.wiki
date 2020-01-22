@@ -4,7 +4,8 @@ This could involve:
 
 * Making suggestions for improving the site's content
   * Either by filing an Issue above
-  * Or by submitting an edit in a Pull Request, if you are comfortable doing so
+  * Or [editing pages via the github web interface](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-another-users-repository), and previewing them, then letting the GitHub system submit a Pull Request for you
+  * Or forking the site and submitting an edit in a Pull Request, if you are comfortable doing so
   * Or letting us know in the #meta-website channel in Discord
 * Picking up any of the [open Issues](https://github.com/include-cpp/include-cpp.github.io/issues) for specific areas that we would like to improve.
   * If you do pick up one of the issues, please add a comment saying so
