@@ -4,7 +4,8 @@ As the site evolves, pages sometimes move to new locations.
 
 Check that all the links in this page work, i.e. go to relevant information and do not give 404.
 
-http://127.0.0.1:4000/internal/check_redirects/
+* http://127.0.0.1:4000/internal/check_redirects/
+* https://www.includecpp.org/internal/check_redirects/
 
 ## Maintaining redirects
 
