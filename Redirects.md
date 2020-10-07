@@ -21,3 +21,9 @@ redirect_from: "/resources/recruitment/"
 ```
 
 It is also possible to give multiple values, see [this example](https://raw.githubusercontent.com/claremacrae/claremacrae.github.io/5ed3c35c56c74c48d09fd74c9a111bc06e0ca1dd/_posts/2014-02-08-sonic-pi-workshop-at-cambridge-raspberry-jam.md) from Clare's website.
+
+## More complicated cases
+
+If there isn't a 1:1 mapping between old page and new, then an intermediate page can be created - so the old page redirects to the intermediate, which contains links to the new locations.
+
+https://www.includecpp.org/resources/new_layout/ is an example of that.
