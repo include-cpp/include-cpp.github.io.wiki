@@ -1,3 +1,6 @@
+<!-- toc -->
+<!-- endToc -->
+
 Thanks for visiting: we welcome any help to improve our website!
 
 This could involve:

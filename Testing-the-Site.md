@@ -1,3 +1,6 @@
+<!-- toc -->
+<!-- endToc -->
+
 Things to test, depending on the nature of changes made:
 
 * The Discord invitation link

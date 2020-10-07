@@ -1,3 +1,9 @@
+<!-- toc -->
+## Contents
+
+  * [Things to do](#things-to-do)
+  * [Checking the pages](#checking-the-pages)<!-- endToc -->
+
 ## Things to do
 
 * Keep images under 100kb

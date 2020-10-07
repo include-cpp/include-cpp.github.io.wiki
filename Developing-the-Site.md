@@ -1,3 +1,11 @@
+<!-- toc -->
+## Contents
+
+  * [Setting up development environment](#setting-up-development-environment)
+  * [Running the test site](#running-the-test-site)
+  * [Documentation](#documentation)
+  * [Important files](#important-files)<!-- endToc -->
+
 Notes for those who wish to change the behaviour or appearing of the site, and to run it on their own machine, to test changes.
 
 These are mostly intended for those not familiar with developing static websites with [Jekyll](https://jekyllrb.com).

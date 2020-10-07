@@ -1,3 +1,8 @@
+<!-- toc -->
+## Contents
+
+  * [Adding a new page](#adding-a-new-page)<!-- endToc -->
+
 ## Adding a new page
 
 * To create a new page, copy [`template-page.md`](https://github.com/include-cpp/include-cpp.github.io/blob/master/template-page.md)

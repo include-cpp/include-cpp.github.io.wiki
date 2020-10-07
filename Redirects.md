@@ -1,3 +1,10 @@
+<!-- toc -->
+## Contents
+
+  * [Testing redirects](#testing-redirects)
+  * [Maintaining redirects](#maintaining-redirects)
+  * [More complicated cases](#more-complicated-cases)<!-- endToc -->
+
 As the site evolves, pages sometimes move to new locations.
 
 ## Testing redirects

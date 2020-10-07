@@ -1,3 +1,11 @@
+<!-- toc -->
+## Contents
+
+  * [Copied files](#copied-files)
+  * [Updating the copied files](#updating-the-copied-files)
+    * [Unsuccessful attempt](#unsuccessful-attempt)
+    * [Worth trying](#worth-trying)<!-- endToc -->
+
 ## Copied files
 
 The repo contains files copied from [the Minimal Mistakes Jekyll theme](https://mmistakes.github.io/minimal-mistakes/) - see also its [GitHub repo](https://github.com/mmistakes/minimal-mistakes).

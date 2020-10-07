@@ -1,3 +1,6 @@
+<!-- toc -->
+<!-- endToc -->
+
 # Wiki for maintaining `#include <C++>` Website 
 
 Welcome to the include-cpp.github.io wiki!
