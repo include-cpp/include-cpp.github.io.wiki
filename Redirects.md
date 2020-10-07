@@ -1,9 +1,12 @@
 <!-- toc -->
 ## Contents
 
+  * [Introduction](#introduction)
   * [Testing redirects](#testing-redirects)
   * [Maintaining redirects](#maintaining-redirects)
   * [More complicated cases](#more-complicated-cases)<!-- endToc -->
+
+## Introduction
 
 As the site evolves, pages sometimes move to new locations.
 
