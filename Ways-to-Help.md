@@ -16,4 +16,4 @@ This could involve:
 * Pairing with one of the site maintainers, via a screen-sharing session to work together on the changes
   * We've found this works really well - both for making the time to work on it, and agreeing changes as we make them, 
 rather than going back-and-forth via a review process
-  * Contact Clare Macrae or Kate Gregory, via Discord, to arrange a time
+  * Contact Kate Gregory, via Discord, to arrange a time
